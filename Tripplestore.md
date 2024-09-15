@@ -9,3 +9,8 @@ Tripplestore database
 * Jena, Java, ASF
 * Mulgara, 
 * Blazegraph, 
+
+References
+* Resource Description Framework (RDF), W3C, [WS](https://www.w3.org/RDF/)
+* OWL, 
+* SKOS, 
