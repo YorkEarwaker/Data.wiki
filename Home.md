@@ -5,3 +5,8 @@ Data realted things.
 * In transit - on the wire
 * In process - applications
 * At end - presentation
+
+References
+* Resource Description Framework (RDF), W3C, [WS](https://www.w3.org/RDF/)
+* OWL, 
+* SKOS, 
