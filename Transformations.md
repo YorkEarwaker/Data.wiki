@@ -30,6 +30,7 @@ To data i/o
 * CSV
 * RDF
 * OWL?
+* HTML
 
 To print
 * PDF
@@ -52,10 +53,21 @@ Browser
 * Modern browser native support for XSLT 1.0
 
 Libs
+
+XSLT libs
 * libxslt - C, XSLT 1.0, & more, GNOME
 * libxml2 - C, XML parsing, GNOME
 * Saxon - Java, JavaScript, .NET, open/closed source, 
 * Xalan - Java, C++, XSLT 1.0, XPath 1.0, ASF
+
+RDF libs 
+some or all of; graph manipulation, serialization, querying, reasoning, strorage
+* RDFLib - Python, server side, graph interface, store in memory & persistent
+* EasyRDF - PHP, server side, 
+* ApacheJena - Java, server side
+* reflib.js - JavaScript, client side, reasoner (inference reasoing)
+* node-rdf - , , data storage
+* RDF-Ext - , , data storage
 
 Command line processors
 xsltproc - Linux/macOS
