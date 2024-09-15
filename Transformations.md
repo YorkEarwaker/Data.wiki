@@ -1,10 +1,10 @@
 XSLT data transformations
 
-|          Input Documents              |      Transformation Application      |       Output Documents          |
-| :------------------------------------ | :----------------------------------- | :-----------------------------  |
-| XML Input, data to transform     ===> |                                      |                                 |
-|                                       |  ===> XML Porcessor, & bespoke code  |  ===>  Reuslt Document, output  |
-| XSLT Code, transformation rules  ===> |                                      |                                 |
+|          Input Documents              |      Transformation Application       |       Output Documents          |
+| :------------------------------------ | :-----------------------------------  | :-----------------------------  |
+| XML Input, data to transform     >>>> |                                       |                                 |
+|                                       |  >>>> XSLT Porcessor, & bespoke code  |  >>>>  Reuslt Document, output  |
+| XSLT Code, transformation rules  >>>> |                                       |                                 |
 
 Transformation
 * XML - input, also output
@@ -56,3 +56,12 @@ Libs
 * libxml2 - C, XML parsing, GNOME
 * Saxon - Java, JavaScript, .NET, open/closed source, 
 * Xalan - Java, C++, XSLT 1.0, XPath 1.0, ASF
+
+Command line processors
+xsltproc - Linux/macOS
+msxsl - Windows
+xml2json - Linus/macOS
+
+xsltproc transform.xsl hello_world.csv > hello_world.xml
+xsltproc transform.xsl hello_world.csv | xml2json -i xml -o json > hello_world.json
+
