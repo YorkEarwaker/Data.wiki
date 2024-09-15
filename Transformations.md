@@ -68,12 +68,17 @@ some or all of; graph manipulation, serialization, querying, reasoning, strorage
 * reflib.js - JavaScript, client side, reasoner (inference reasoing)
 * node-rdf - , , data storage
 * RDF-Ext - , , data storage
+* sparql-spin-js3 - , , parsing (Turtle, SPARQL, )
 
 Command line processors
 * xsltproc - Linux/macOS
 * msxsl - Windows
 * xml2json - Linus/macOS
 
+Examples
 * xsltproc transform.xsl hello_world.csv > hello_world.xml
 * xsltproc transform.xsl hello_world.csv | xml2json -i xml -o json > hello_world.json
 
+File extensions
+* .xml, xaml, xsl, xslt, xsd, xul, kml, svg, mxml, xsml, 
+* <todo: others to list, >
