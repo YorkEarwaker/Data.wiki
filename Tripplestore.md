@@ -3,9 +3,9 @@ Tripplestore
 * Graphs
 * RDF
 
-Tripple stores
-* Eclipse RDF4J (formerly OpenRDF Sesame), Java
+Tripplestore database
+* RDF4J (formerly OpenRDF Sesame), Java, Eclipse
 * CubicWeb, Python
-* Jena, Java
+* Jena, Java, ASF
 * Mulgara, 
 * Blazegraph, 
