@@ -1,12 +1,11 @@
 XSLT data transformations
 
-``
          Input Documents              |      Transformation Application     |       Output Documents       
-___________________________________________________________________________________________________________
+-----------------------------------------------------------------------------------------------------------
 XML Input, data to transform     ---> |                                     |                              
                                       | ---> XML Porcessor, & bespoke code  | --->  Reuslt Document, output
 XSLT Code, transformation rules  ---> |                                     |                              
-``
+
 Transformation
 * XML - input, also output
 * XSD - schema
