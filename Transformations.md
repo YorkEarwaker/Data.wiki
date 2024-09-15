@@ -6,6 +6,10 @@ XSLT data transformations
 |                                       |  >>>> XSLT Porcessor, & bespoke code  |  >>>>  Reuslt Document, output  |
 | XSLT Code, transformation rules  >>>> |                                       |                                 |
 
+ETL Extract, Transform, Load, structured data and smaller data volumes, better quality control and data governance
+
+ELT Extract, Load, Transform, large data volumes, ustructured data, complex tranformations, reduced latecy and faster data laoding
+
 Transformation
 * XML - input, also output
 * XSD - schema
