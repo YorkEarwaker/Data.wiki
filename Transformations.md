@@ -82,3 +82,6 @@ Examples
 File extensions
 * .xml, xaml, xsl, xslt, xsd, xul, kml, svg, mxml, xsml, 
 * <todo: others to list, >
+
+References
+* Comparison of RDFJS libraries, W3C, [WS](https://www.w3.org/community/rdfjs/wiki/Comparison_of_RDFJS_libraries)
