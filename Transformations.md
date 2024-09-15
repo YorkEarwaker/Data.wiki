@@ -70,10 +70,10 @@ some or all of; graph manipulation, serialization, querying, reasoning, strorage
 * RDF-Ext - , , data storage
 
 Command line processors
-xsltproc - Linux/macOS
-msxsl - Windows
-xml2json - Linus/macOS
+* xsltproc - Linux/macOS
+* msxsl - Windows
+* xml2json - Linus/macOS
 
-xsltproc transform.xsl hello_world.csv > hello_world.xml
-xsltproc transform.xsl hello_world.csv | xml2json -i xml -o json > hello_world.json
+* xsltproc transform.xsl hello_world.csv > hello_world.xml
+* xsltproc transform.xsl hello_world.csv | xml2json -i xml -o json > hello_world.json
 
