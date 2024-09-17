@@ -1,7 +1,8 @@
 Tripplestore
 
-* Graphs
-* RDF
+* Triple; subject, predicate, object
+* Graphs; directed knowledge graph
+* RDF; triple data format, metadata model, 
 
 Tripplestore database
 * RDF4J (formerly OpenRDF Sesame), Java, Eclipse
