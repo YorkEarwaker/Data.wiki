@@ -1,10 +1,10 @@
 XSLT data transformations
 
-|          Input Documents              |      Transformation Application       |       Output Documents          |
-| :------------------------------------ | :-----------------------------------  | :-----------------------------  |
-| XML Input, data to transform     >>>> |                                       |                                 |
-|                                       |  >>>> XSLT Porcessor, & bespoke code  |  >>>>  Reuslt Document, output  |
-| XSLT Code, transformation rules  >>>> |                                       |                                 |
+|          Input Documents              |      Transformation Application       |       Output Documents           |
+| :-----------------------------------  | :-----------------------------------  | :------------------------------  |
+| XML Input, data to transform     >>>> |                                       |                                  |
+|                                       |  >>>> XSLT Porcessor, & bespoke code  |  >>>>  Reuslt Documents, output  |
+| XSLT Code, transformation rules  >>>> |                                       |                                  |
 
 ETL Extract, Transform, Load, structured data and smaller data volumes, better quality control and data governance
 
@@ -17,7 +17,7 @@ Transformation
 * XSL FO - output to PDF 
 * Regular expressions - supported in XSLT 2.0, aka rational expressions, 
 
-Data model throuput
+Data model throughput
 * XQuery
 * XPath
 * XDM - XQuery & XPath Data Model
@@ -75,16 +75,19 @@ some or all of; graph manipulation, serialization, querying, reasoning, strorage
 * sparql-spin-js3 - , , parsing (Turtle, SPARQL, )
 
 Command line processors
+* many of the software libraries listed elsewhere.
 * xsltproc - Linux/macOS
-* msxsl - Windows
 * xml2json - Linus/macOS
+* msxsl - Windows - discontinued, posed secutiry threat
 
 Examples
 * xsltproc transform.xsl hello_world.csv > hello_world.xml
 * xsltproc transform.xsl hello_world.csv | xml2json -i xml -o json > hello_world.json
 
 File extensions
-* .xml, xaml, xsl, xslt, xsd, xul, kml, svg, mxml, xsml, 
+* xml, xaml, xsl, xslt, xsd, xul, kml, svg, mxml, xsml, 
+* json, n3, owl, rdf, rdfs, ttl, ...
+* html, xhtml, pdf, 
 * <todo: others to list, >
 
 References
