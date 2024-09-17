@@ -1,6 +1,6 @@
 Welcome to the Data wiki!
 
-Data realted things.
+Data related things.
 * At rest - rdb/file
 * In transit - on the wire
 * In process - applications
