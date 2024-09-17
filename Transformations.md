@@ -3,7 +3,7 @@ XSLT data transformations
 |          Input Documents              |      Transformation Application       |       Output Documents           |
 | :-----------------------------------  | :-----------------------------------  | :------------------------------  |
 | XML Input, data to transform     >>>> |                                       |                                  |
-|                                       |  >>>> XSLT Porcessor, & bespoke code  |  >>>>  Reuslt Documents, output  |
+|                                       |  >>>> XSLT Porcessor, & bespoke code  |  >>>>  Result Documents, output  |
 | XSLT Code, transformation rules  >>>> |                                       |                                  |
 
 ETL Extract, Transform, Load, structured data and smaller data volumes, better quality control and data governance
