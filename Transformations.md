@@ -10,6 +10,8 @@ ETL Extract, Transform, Load, structured data and smaller data volumes, better q
 
 ELT Extract, Load, Transform, large data volumes, ustructured data, complex tranformations, reduced latecy and faster data laoding
 
+Cleansing, data wrangling, 
+
 Transformation
 * XML - input, also output
 * XSD - schema
@@ -55,6 +57,9 @@ XSLT 3.0 support for
 Browser
 * XSLT 3.0 JavaScript lib can be hosted in browser
 * Modern browser native support for XSLT 1.0
+
+Tools
+* OpenRefine, [WS](https://openrefine.org/) cleansing messy data, transformations, 
 
 Libs
 
