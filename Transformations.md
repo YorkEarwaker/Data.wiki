@@ -59,8 +59,8 @@ Browser
 * Modern browser native support for XSLT 1.0
 
 Tools
-* OpenRefine, [WS](https://openrefine.org/) cleansing messy data, transformations, 
-* OntoRefine, [WS](https://www.ontotext.com/products/ontotext-refine/) 
+* OpenRefine, [WS](https://openrefine.org/) convert to RDF, cleansing messy data, transformations, 
+* OntoRefine, [WS](https://www.ontotext.com/products/ontotext-refine/) convert to RDF, 
 
 Libs
 
