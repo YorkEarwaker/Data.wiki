@@ -12,6 +12,13 @@ Tripplestore database
 * Blazegraph, 
 
 References
+
+Terms
+
 * Resource Description Framework (RDF), W3C, [WS](https://www.w3.org/RDF/)
 * OWL, 
 * SKOS, 
+
+News Papers
+
+* Understanding Linked Data Formats Turtle vs RDF/XML vs N-Triples vs JSON-LD, Oct 10, 2018, Angus Addlesee, Wallscope [WS](https://medium.com/wallscope/understanding-linked-data-formats-rdf-xml-vs-turtle-vs-n-triples-eb931dbe9827)
