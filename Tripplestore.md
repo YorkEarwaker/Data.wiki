@@ -18,6 +18,11 @@ Graph database < todo: move elsewhere? >
 
 References
 
+Terms
+* Big Data
+* Linked Data
+* Semantic Web
+
 Technology - linked data universe
 * JSON, [WP](https://en.wikipedia.org/wiki/Json)
 * JSON-LD, [WP](https://en.wikipedia.org/wiki/JSON-LD)
@@ -38,8 +43,8 @@ Query languages
 * SQL, rdbms, not for RDF tripplestore db or graph db, SQL/PGQ read only graph query inside SQL statement, close cross project work with GQL for SQL/PGQ  extesion to ISO 9075 SQL
 * SPARQL, W3C, RDF query language, 
 
-Query API models
-* NGSI-LD, context information, IIOT, IOT, SoS, technology base; RDF, RDFS, OWL, JSON, JSON-LD, HTTP, URI, IRI, 
+Query API
+* NGSI-LD, ETSI, context information, IIOT, IOT, SoS, technology base; RDF, RDFS, OWL, JSON, JSON-LD, HTTP, URI, IRI, 
 
 DB Types
 * RDBMS, SQL
