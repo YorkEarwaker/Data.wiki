@@ -67,8 +67,8 @@ Libs
 XSLT libs
 * libxslt - C, XSLT 1.0, & more, GNOME
 * libxml2 - C, XML parsing, GNOME
-* Saxon - Java, JavaScript, .NET, open/closed source, 
-* Xalan - Java, C++, XSLT 1.0, XPath 1.0, ASF
+* Saxon - Java, JavaScript, .NET, open/closed source, XSLT 3.0, ... WS
+* Xalan - Java, C++, XSLT 1.0, XPath 1.0, ASF, [WS](https://xalan.apache.org/)
 
 RDF libs 
 some or all of; graph manipulation, serialization, querying, reasoning, strorage
