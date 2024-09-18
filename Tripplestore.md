@@ -50,9 +50,10 @@ Query API
 * NGSI-LD, ETSI, context information, IIOT, IOT, SoS, technology base; RDF, RDFS, OWL, JSON, JSON-LD, HTTP, URI, IRI, 
 
 DB Types
-* RDBMS, SQL
-* Graph database, [WP](https://en.wikipedia.org/wiki/Graph_database), NoSQL
-* Tripplestore database, [WP](https://en.wikipedia.org/wiki/Triplestore), NoSQL
+* Documentstore database, NoSQL, implicite relations, schemaless, cms/dms, 
+* Graph database, [WP](https://en.wikipedia.org/wiki/Graph_database), NoSQL, explicite relations, 
+* RDBMS, SQL, explicite relations, third normal form, 
+* Tripplestore database, [WP](https://en.wikipedia.org/wiki/Triplestore), NoSQL, explicite relations, RDF specific, inference, reasoning, ai, 
 
 News Papers
 * Understanding Linked Data Formats Turtle vs RDF/XML vs N-Triples vs JSON-LD, Oct 10, 2018, Angus Addlesee, Wallscope [WS](https://medium.com/wallscope/understanding-linked-data-formats-rdf-xml-vs-turtle-vs-n-triples-eb931dbe9827)
