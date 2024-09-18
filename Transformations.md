@@ -98,3 +98,5 @@ File extensions
 
 References
 * Comparison of RDFJS libraries, W3C, [WS](https://www.w3.org/community/rdfjs/wiki/Comparison_of_RDFJS_libraries)
+* Comparison of XML editors, [WP](https://en.wikipedia.org/wiki/Comparison_of_XML_editors)
+
