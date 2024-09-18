@@ -1,10 +1,10 @@
-Tripplestore
+Triplestore
 
 * Triple; subject, predicate, object
 * Graphs; directed knowledge graph
 * RDF; triple data format, metadata model, 
 
-Tripplestore database
+Triplestore database
 * RDF4J (formerly OpenRDF Sesame), Java, Eclipse
 * CubicWeb, Python
 * Jena, Java, open source, ASF
@@ -43,7 +43,7 @@ Query languages
 * GSQL, proprietry?
 * Morpheus, AFS, Apache Spark
 * PGQ, SQL/PGQ read only graph query inside SQL statement, close cross project work with GQL for SQL/PGQ  extesion to ISO 9075 SQL
-* SPARQL, W3C, RDF query language for tripplestore, semantic querying, supports inference as first class feature, widely adopted standard
+* SPARQL, W3C, RDF query language for triplestore, semantic querying, supports inference as first class feature, widely adopted standard
 * SQL, rdbms, not for RDF tripplestore db or graph db, very mature standard, 
 
 Query API
