@@ -16,7 +16,7 @@ Transformation
 * XML - input, also output
 * XSD - schema
 * XSLT - transformation rules
-* XSL FO - output to PDF 
+* XSL FO - output to PDF, Postscript, to be depricated? 
 * Regular expressions - supported in XSLT 2.0, aka rational expressions, 
 
 Data model throughput
@@ -35,7 +35,7 @@ To data i/o
 * JSON
 * CSV
 * RDF
-* OWL?
+* OWL
 * HTML
 
 To print
