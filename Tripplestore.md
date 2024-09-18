@@ -27,7 +27,7 @@ Technology - linked data universe
 * JSON, [WP](https://en.wikipedia.org/wiki/Json)
 * JSON-LD, [WP](https://en.wikipedia.org/wiki/JSON-LD)
 * HTTP, IETF, [WP](https://en.wikipedia.org/wiki/HTTP)
-* International Resource Identifier IRI, WP, WS 
+* International Resource Identifier IRI, IETF, [WP](https://en.wikipedia.org/wiki/Internationalized_Resource_Identifier), WS 
 * OWL, W3C, [WP](https://en.wikipedia.org/wiki/Web_Ontology_Language), WS
 * Resource Description Framework (RDF), W3C, [WP](https://en.wikipedia.org/wiki/Resource_Description_Framework), [WS](https://www.w3.org/RDF/)
 * RDFS, W3C, [WP](https://en.wikipedia.org/wiki/RDFS)
