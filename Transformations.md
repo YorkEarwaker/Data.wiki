@@ -91,9 +91,10 @@ Examples
 * xsltproc transform.xsl hello_world.csv | xml2json -i xml -o json > hello_world.json
 
 File extensions
-* xml, xaml, xsl, xslt, xsd, xul, kml, svg, mxml, xsml, 
-* json, n3, owl, rdf, rdfs, ttl, ...
+* xml, xaml, xsl, xslt, xsd, dtd, xul, kml, svg, mxml, xsml, 
+* json, n3, owl, rdf, rdfs, ttl, ... 
 * html, xhtml, pdf, 
+* fo?
 * <todo: others to list, >
 
 References
