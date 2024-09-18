@@ -37,11 +37,14 @@ Technology - linked data universe
 Query languages
 * Cypher, declarative graph query language, developed for Neo4j, proprietry?
 * openCypher, open source, contibutor to ISO GQL [WS](https://opencypher.org/)
+* G-Core, 
 * Graph Query Language GQL, ISO, [WP](https://en.wikipedia.org/wiki/Graph_Query_Language), [WS](https://www.gqlstandards.org/)
 * Gremlin, ASF, graph traversal language, OLTP graph db, OLAP graph processor, for Apache Tinkerpop
 * GSQL, proprietry?
-* SQL, rdbms, not for RDF tripplestore db or graph db, SQL/PGQ read only graph query inside SQL statement, close cross project work with GQL for SQL/PGQ  extesion to ISO 9075 SQL
-* SPARQL, W3C, RDF query language, 
+* Morpheus, AFS, Apache Spark
+* PGQ, SQL/PGQ read only graph query inside SQL statement, close cross project work with GQL for SQL/PGQ  extesion to ISO 9075 SQL
+* SPARQL, W3C, RDF query language for tripplestore, semantic querying, supports inference as first class feature, widely adopted standard
+* SQL, rdbms, not for RDF tripplestore db or graph db, very mature standard, 
 
 Query API
 * NGSI-LD, ETSI, context information, IIOT, IOT, SoS, technology base; RDF, RDFS, OWL, JSON, JSON-LD, HTTP, URI, IRI, 
