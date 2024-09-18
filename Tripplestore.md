@@ -18,18 +18,28 @@ Graph database < todo: move elsewhere? >
 
 References
 
-Terms
-* OWL, 
-* Resource Description Framework (RDF), W3C, WP, [WS](https://www.w3.org/RDF/)
-* SKOS, 
+Technology - linked data universe
+* JSON, [WP](https://en.wikipedia.org/wiki/Json)
+* JSON-LD, [WP](https://en.wikipedia.org/wiki/JSON-LD)
+* HTTP, IETF, [WP](https://en.wikipedia.org/wiki/HTTP)
+* International Resource Identifier IRI, WP, WS 
+* OWL, W3C, [WP](https://en.wikipedia.org/wiki/Web_Ontology_Language), WS
+* Resource Description Framework (RDF), W3C, [WP](https://en.wikipedia.org/wiki/Resource_Description_Framework), [WS](https://www.w3.org/RDF/)
+* RDFS, W3C, [WP](https://en.wikipedia.org/wiki/RDFS)
+* SKOS, W3C, WP, WS
+* URI, [WP](https://en.wikipedia.org/wiki/URI)
 
 Query languages
-* Cypher, declarative graph query language, developed for Neo4j 
+* Cypher, declarative graph query language, developed for Neo4j, proprietry?
 * openCypher, open source, contibutor to ISO GQL [WS](https://opencypher.org/)
 * Graph Query Language GQL, ISO, [WP](https://en.wikipedia.org/wiki/Graph_Query_Language), [WS](https://www.gqlstandards.org/)
-* Gremlin, ASF, graph traversal language, OLTP graph db, OLAP graph processor
-* SQL, rdbms, not RDF tripple
+* Gremlin, ASF, graph traversal language, OLTP graph db, OLAP graph processor, for Apache Tinkerpop
+* GSQL, proprietry?
+* SQL, rdbms, not for RDF tripplestore db or graph db, SQL/PGQ read only graph query inside SQL statement, close cross project work with GQL for SQL/PGQ  extesion to ISO 9075 SQL
 * SPARQL, W3C, RDF query language, 
+
+Query API models
+* NGSI-LD, context information, IIOT, IOT, SoS, technology base; RDF, RDFS, OWL, JSON, JSON-LD, HTTP, URI, IRI, 
 
 DB Types
 * RDBMS, SQL
