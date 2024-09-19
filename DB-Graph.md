@@ -2,6 +2,7 @@ Gragh
 
 * nodes, edges
 * labled
+* NoSQL, 
 
 Graph database < todo: move elsewhere? >
 * DataStax Astra DB
