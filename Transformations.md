@@ -25,13 +25,13 @@ Data model throughput
 * XDM - XQuery & XPath Data Model
 * XForms
 
-Data input
+Data input - XSLT will only take XML conformant things as data imput
 * XML
-* RDB tables
-* GIS 
-* CSV, others
+* RDB tables, as XML
+* GIS, as XML
+* XML output from others sources
 
-To data i/o
+To data i/o - the linked data world of things, non XML conformant things must first be parsed and transformed to XML by means other than XSLT processor, 
 * JSON
 * CSV
 * RDF
@@ -70,8 +70,7 @@ XSLT libs
 * Saxon - Java, JavaScript, .NET, open/closed source, XSLT 3.0, ... WS
 * Xalan - Java, C++, XSLT 1.0, XPath 1.0, ASF, [WS](https://xalan.apache.org/)
 
-RDF libs 
-some or all of; graph manipulation, serialization, querying, reasoning, strorage
+RDF libs - some or all of; graph manipulation, serialization, querying, reasoning, strorage
 * RDFLib - Python, server side, graph interface, store in memory & persistent
 * EasyRDF - PHP, server side, 
 * ApacheJena - Java, server side
