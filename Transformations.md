@@ -70,6 +70,8 @@ Browser
 
 Tools
 * Cocoon, [WP](https://en.wikipedia.org/wiki/Apache_Cocoon), ASF, 
+* XML Calabash [WS](http://xmlcalabash.com/) open source XProc processor, 
+* MorganaXProc [WS](http://www.xml-project.com/), open source XProc processor, 
 * OpenRefine, [WS](https://openrefine.org/) convert to RDF, cleansing messy data, transformations, 
 * OntoRefine, [WS](https://www.ontotext.com/products/ontotext-refine/) convert to RDF, 
 
