@@ -26,6 +26,7 @@ Terms
 * Big Data
 * Linked Data
 * Ontology
+* Ontology alignment, [WP](https://en.wikipedia.org/wiki/Ontology_alignment) see SKOS
 * Semantic Web
 
 Technology - linked data universe
