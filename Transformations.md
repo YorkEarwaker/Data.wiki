@@ -84,15 +84,6 @@ XSLT libs
 * Saxon - Java, JavaScript, .NET, open/closed source, XSLT 3.0, ... WS
 * Xalan - Java, C++, XSLT 1.0, XPath 1.0, ASF, [WS](https://xalan.apache.org/)
 
-RDF libs - some or all of; graph manipulation, serialization, querying, reasoning, strorage
-* RDFLib - Python, server side, graph interface, store in memory & persistent
-* EasyRDF - PHP, server side, 
-* ApacheJena - Java, server side
-* reflib.js - JavaScript, client side, reasoner (inference reasoing)
-* node-rdf - , , data storage
-* RDF-Ext - , , data storage
-* sparql-spin-js3 - , , parsing (Turtle, SPARQL, )
-
 Command line processors
 * many of the software libraries listed elsewhere.
 * xsltproc - Linux/macOS
