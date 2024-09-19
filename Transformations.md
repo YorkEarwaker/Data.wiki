@@ -15,7 +15,7 @@ Cleansing, data wrangling,
 Transformation
 * XML - input, also output
 * XSD - schema
-* XSLT - transformation rules
+* XSLT [WP](https://en.wikipedia.org/wiki/XSLT), transformation rules
 * XSL FO - output to PDF, Postscript, to be depricated? 
 * Regular expressions - supported in XSLT 2.0, aka rational expressions, 
 
