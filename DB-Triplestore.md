@@ -36,7 +36,7 @@ Technology - linked data universe
 * URI, [WP](https://en.wikipedia.org/wiki/URI)
 
 Query languages
-* SPARQL, W3C, RDF query language for triplestore, semantic querying, supports inference as first class feature, widely adopted standard
+* SPARQL, W3C, [WP](https://en.wikipedia.org/wiki/SPARQL) WS RDF query language for triplestore, semantic querying, supports inference as first class feature, widely adopted standard
 * SQL, rdbms, not for RDF tripplestore db or graph db, very mature standard, 
 
 Query API
