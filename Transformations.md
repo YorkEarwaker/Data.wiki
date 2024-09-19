@@ -32,11 +32,12 @@ Data input - XSLT will only take XML conformant things as data imput
 * XML output from others sources
 
 To data i/o - the linked data world of things, non XML conformant things must first be parsed and transformed to XML by means other than XSLT processor, 
-* JSON
-* CSV
-* RDF
-* OWL
-* HTML
+* JSON WP, serialisation
+* CSV WP, flat file, comman speparated 
+* RDF WP, SPO triples
+* OWL WP, ontology
+* HTML WP, presentation
+* Notation 3 N3 WP, non XML serialisation of represetation of RDF models, 
 
 To print
 * PDF
