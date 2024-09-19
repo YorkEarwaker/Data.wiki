@@ -28,10 +28,10 @@ Transformation
 * Regular expressions - supported in XSLT 2.0, aka rational expressions, 
 
 Data model throughput
-* XSD W3C, schema
-* XSL W3C, stye sheet for xml,  
-* XQuery W3C, 
-* XPath W3C,
+* XSD W3C, schema for xml docs, 
+* XSL W3C, styesheet for xml docs, 
+* XQuery W3C, querying xml docs
+* XPath W3C, navigating xml docs
 * XDM - XQuery & XPath Data Model
 * XSL FO W3C, output to PDF, Postscript, to be depricated? discontinued in 2013?
 * XForms W3C, programitic, 
