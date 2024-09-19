@@ -10,7 +10,7 @@ Graph based storage a set of subjects and object which are a network of intercon
 Triplestore database
 * RDF4J (formerly OpenRDF Sesame), Java, Eclipse
 * CubicWeb, Python
-* Jena, Java, open source, ASF
+* Jena, [WP](https://en.wikipedia.org/wiki/Apache_Jena) WS Java, open source, ASF
 * Mulgara, 
 * Blazegraph, 
 * Exist-db, open source, rdf, rdfs, owl, xml, sparql 1.1 most of, 
