@@ -14,7 +14,8 @@ Triplestore database
 * Mulgara, 
 * Blazegraph, 
 * Exist-db, open source, rdf, rdfs, owl, xml, sparql 1.1 most of, 
-* dbpedia, [WS](https://www.dbpedia.org/)
+* dbpedia, [WS](https://www.dbpedia.org/), dbpedia is built on Virtuoso, 
+* Virtuoso Universal Server, [WP](https://en.wikipedia.org/wiki/Virtuoso_Universal_Server)
 
 Tools
 * ViziQuer, SPARQL queries on SPRAQl end points
