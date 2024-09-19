@@ -8,7 +8,7 @@ Triplestore
 Graph based storage a set of subjects and object which are a network of interconnected nodes as connected by predicate edges. Triplestore is a special case of graphstore specifically for RDF. 
 
 Triplestore database
-* RDF4J (formerly OpenRDF Sesame), Java, Eclipse
+* RDF4J [WP](https://en.wikipedia.org/wiki/RDF4J) (formerly OpenRDF Sesame), Java, Eclipse
 * CubicWeb, Python
 * Jena, [WP](https://en.wikipedia.org/wiki/Apache_Jena) WS Java, open source, ASF
 * Mulgara, 
@@ -40,12 +40,15 @@ Technology - linked data universe
 * URI, [WP](https://en.wikipedia.org/wiki/URI)
 
 Query languages
+* GeoSPARQL, [WP](https://en.wikipedia.org/wiki/GeoSPARQL), geo spacial linked data, ontology, geo spacial RDF data exchange, 
 * SPARQL, W3C, [WP](https://en.wikipedia.org/wiki/SPARQL) WS RDF query language for triplestore, semantic querying, supports inference as first class feature, widely adopted standard
 * SQL, rdbms, not for RDF tripplestore db or graph db, very mature standard, SPARQL query to SQL tools
 * XQuery, SPARQL query to xquery tools
 
 Query API
 * NGSI-LD, ETSI, context information, IIOT, IOT, SoS, technology base; RDF, RDFS, OWL, JSON, JSON-LD, HTTP, URI, IRI,   
+* GeoJSON data serialization 
+* KML data serialization google
 
 News Papers
 * Understanding Linked Data Formats Turtle vs RDF/XML vs N-Triples vs JSON-LD, Oct 10, 2018, Angus Addlesee, Wallscope [WS](https://medium.com/wallscope/understanding-linked-data-formats-rdf-xml-vs-turtle-vs-n-triples-eb931dbe9827)
