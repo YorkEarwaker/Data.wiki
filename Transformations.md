@@ -13,17 +13,18 @@ ELT Extract, Load, Transform, large data volumes, ustructured data, complex tran
 Cleansing, data wrangling, 
 
 Transformation
-* XML - input, also output
-* XSD - schema
-* XSLT [WP](https://en.wikipedia.org/wiki/XSLT), transformation rules
-* XSL FO - output to PDF, Postscript, to be depricated? 
+* XML W3C, input, also output
+* XProc W3C, [WP](https://en.wikipedia.org/wiki/XProc), [WS](https://xproc.org/), an XML transformaiton language, pipelines, xml, xhtml, text, json, binary 
+* XSD W3C, schema
+* XSLT W3C, [WP](https://en.wikipedia.org/wiki/XSLT), transformation rules
+* XSL FO W3C, output to PDF, Postscript, to be depricated? 
 * Regular expressions - supported in XSLT 2.0, aka rational expressions, 
 
 Data model throughput
-* XQuery
-* XPath
+* XQuery W3C, 
+* XPath W3C,
 * XDM - XQuery & XPath Data Model
-* XForms
+* XForms W3C?,
 
 Data input - XSLT will only take XML conformant things as data imput
 * XML
@@ -34,13 +35,13 @@ Data input - XSLT will only take XML conformant things as data imput
 To data i/o - the linked data world of things, non XML conformant things must first be parsed and transformed to XML by means other than XSLT processor, 
 * JSON WP, serialisation
 * CSV WP, flat file, comman speparated 
-* RDF WP, SPO triples
-* OWL WP, ontology
-* HTML WP, presentation
+* RDF  W3C, WP, SPO triples
+* OWL  W3C, WP, ontology
+* HTML IETF, WP, presentation
 
 To print
-* PDF
-* PostScript
+* PDF Adobe
+* PostScript Adobe?
 
 To image?
 * PNG? 
@@ -59,6 +60,7 @@ Browser
 * Modern browser native support for XSLT 1.0
 
 Tools
+* Cocoon, [WP](https://en.wikipedia.org/wiki/Apache_Cocoon), ASF, 
 * OpenRefine, [WS](https://openrefine.org/) convert to RDF, cleansing messy data, transformations, 
 * OntoRefine, [WS](https://www.ontotext.com/products/ontotext-refine/) convert to RDF, 
 
