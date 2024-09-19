@@ -26,7 +26,7 @@ Terms
 * Big Data
 * Linked Data
 * Ontology
-* Ontology alignment, [WP](https://en.wikipedia.org/wiki/Ontology_alignment) see SKOS
+* Ontology alignment, [WP](https://en.wikipedia.org/wiki/Ontology_alignment) see SKOS, also ontology mapping for mono-lingual and cross-lingual,
 * Semantic Web
 
 Technology - linked data universe
