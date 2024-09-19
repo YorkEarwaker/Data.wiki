@@ -22,7 +22,7 @@ XSLT data transformations
 
 
 Transformation
-* XML W3C, input, also output
+* XML W3C, [WS](https://www.xml.com/) input, throughput, output
 * XProc W3C, [WP](https://en.wikipedia.org/wiki/XProc), [WS](https://xproc.org/), an XML transformaiton language, pipelines, xml, xhtml, text, json, binary 
 * XSD W3C, schema
 * XSLT W3C, [WP](https://en.wikipedia.org/wiki/XSLT), transformation rules
