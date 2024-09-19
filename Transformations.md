@@ -1,3 +1,17 @@
+Transformations
+
+Pipelines, document transformation, 
+
+ETL Extract, Transform, Load, structured data and smaller data volumes, better quality control and data governance
+
+ELT Extract, Load, Transform, large data volumes, ustructured data, complex tranformations, reduced latecy and faster data laoding
+
+Cleansing, data wrangling, 
+
+XProc pipelines
+<todo: table as for xslt>
+
+
 XSLT data transformations
 
 |          Input Documents              |      Transformation Application       |       Output Documents           |
@@ -6,11 +20,6 @@ XSLT data transformations
 |                                       |  >>>> XSLT Porcessor, & bespoke code  |  >>>>  Result Documents, output  |
 | XSLT Code, transformation rules  >>>> |                                       |                                  |
 
-ETL Extract, Transform, Load, structured data and smaller data volumes, better quality control and data governance
-
-ELT Extract, Load, Transform, large data volumes, ustructured data, complex tranformations, reduced latecy and faster data laoding
-
-Cleansing, data wrangling, 
 
 Transformation
 * XML W3C, input, also output
