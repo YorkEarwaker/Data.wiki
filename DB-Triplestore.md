@@ -20,8 +20,6 @@ Triplestore database
 Tools
 * ViziQuer, SPARQL queries on SPRAQL end points
 
-References
-
 Terms
 * Big Data
 * Linked Data
@@ -62,6 +60,9 @@ RDF libs - some or all of; graph manipulation, serialization, querying, reasonin
 * node-rdf - , , data storage
 * RDF-Ext - , , data storage
 * sparql-spin-js3 - , , parsing (Turtle, SPARQL, )
+
+References
+* Comparison of RDFJS libraries, W3C, [WS](https://www.w3.org/community/rdfjs/wiki/Comparison_of_RDFJS_libraries)
 
 News Papers
 * Understanding Linked Data Formats Turtle vs RDF/XML vs N-Triples vs JSON-LD, Oct 10, 2018, Angus Addlesee, Wallscope [WS](https://medium.com/wallscope/understanding-linked-data-formats-rdf-xml-vs-turtle-vs-n-triples-eb931dbe9827)
