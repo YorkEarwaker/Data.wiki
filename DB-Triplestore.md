@@ -57,5 +57,5 @@ Query API
 News Papers
 * Understanding Linked Data Formats Turtle vs RDF/XML vs N-Triples vs JSON-LD, Oct 10, 2018, Angus Addlesee, Wallscope [WS](https://medium.com/wallscope/understanding-linked-data-formats-rdf-xml-vs-turtle-vs-n-triples-eb931dbe9827)
 * Tackling Big Data Challenges with Linked Data, Sep 5, 2018, Angus Addlesee, Wallscope, [WS](https://medium.com/wallscope/tackling-big-data-challenges-with-linked-data-278b0761a6de)
-* Difference between Virtuoso Native RDF Quad Store and Virtuoso SQL-Based RDF Triple Store, [WS](https://stackoverflow.com/questions/17719341/difference-between-virtuoso-native-rdf-quad-store-and-virtuoso-sql-based-rdf-tri), 2013, StackOverflow
+* Difference between Virtuoso Native RDF Quad Store and Virtuoso SQL-Based RDF Triple Store, 2013, StackOverflow, [WS](https://stackoverflow.com/questions/17719341/difference-between-virtuoso-native-rdf-quad-store-and-virtuoso-sql-based-rdf-tri)
 
