@@ -16,6 +16,9 @@ Triplestore database
 * Exist-db, open source, rdf, rdfs, owl, xml, sparql 1.1 most of, 
 * dbpedia, [WS](https://www.dbpedia.org/)
 
+Tools
+* ViziQuer, SPARQL queries on SPRAQl end points
+
 References
 
 Terms
@@ -37,7 +40,8 @@ Technology - linked data universe
 
 Query languages
 * SPARQL, W3C, [WP](https://en.wikipedia.org/wiki/SPARQL) WS RDF query language for triplestore, semantic querying, supports inference as first class feature, widely adopted standard
-* SQL, rdbms, not for RDF tripplestore db or graph db, very mature standard, 
+* SQL, rdbms, not for RDF tripplestore db or graph db, very mature standard, SPARQL query to SQL tools
+* XQuery, SPARQL query to xquery tools
 
 Query API
 * NGSI-LD, ETSI, context information, IIOT, IOT, SoS, technology base; RDF, RDFS, OWL, JSON, JSON-LD, HTTP, URI, IRI,   
