@@ -36,7 +36,7 @@ Technology - linked data universe
 * OWL, W3C, [WP](https://en.wikipedia.org/wiki/Web_Ontology_Language), WS
 * Resource Description Framework (RDF), W3C, [WP](https://en.wikipedia.org/wiki/Resource_Description_Framework), [WS](https://www.w3.org/RDF/)
 * RDF Schema RDFS, W3C, [WP](https://en.wikipedia.org/wiki/RDFS)
-* Rule Interchange Format RIF, W3C, [WP](https://en.wikipedia.org/wiki/Rule_Interchange_Format)
+* Rule Interchange Format RIF, W3C, [WP](https://en.wikipedia.org/wiki/Rule_Interchange_Format), RIF run time, PRR model time, equivalencies to OMG's Production Rule Representation (PRR) for modelling in UML
 * Shapes Contraint Language SHACL, W3C, [WP](https://en.wikipedia.org/wiki/SHACL), [WS](https://www.w3.org/TR/shacl/), RDF shapes graphs, validation of RDF data graphs, 
 * SKOS, W3C, WP, WS
 * URI, IETF, [WP](https://en.wikipedia.org/wiki/URI)
