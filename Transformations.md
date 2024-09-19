@@ -37,7 +37,6 @@ To data i/o - the linked data world of things, non XML conformant things must fi
 * RDF WP, SPO triples
 * OWL WP, ontology
 * HTML WP, presentation
-* Notation 3 N3 WP, non XML serialisation of represetation of RDF models, 
 
 To print
 * PDF
