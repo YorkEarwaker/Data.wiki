@@ -25,7 +25,6 @@ Transformation
 * XML W3C, [WS](https://www.xml.com/) input, throughput, output
 * XProc W3C, [WP](https://en.wikipedia.org/wiki/XProc), [WS](https://xproc.org/), an XML transformaiton language, pipelines, xml, xhtml, text, json, binary 
 * XSLT W3C, [WP](https://en.wikipedia.org/wiki/XSLT), transformation rules
-* XSL FO W3C, output to PDF, Postscript, to be depricated? 
 * Regular expressions - supported in XSLT 2.0, aka rational expressions, 
 
 Data model throughput
@@ -34,6 +33,7 @@ Data model throughput
 * XQuery W3C, 
 * XPath W3C,
 * XDM - XQuery & XPath Data Model
+* XSL FO W3C, output to PDF, Postscript, to be depricated? discontinued in 2013?
 * XForms W3C, programitic, 
 
 Data input - XSLT will only take XML conformant things as data imput
