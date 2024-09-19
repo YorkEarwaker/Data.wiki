@@ -35,9 +35,11 @@ Technology - linked data universe
 * International Resource Identifier IRI, IETF, [WP](https://en.wikipedia.org/wiki/Internationalized_Resource_Identifier), WS 
 * OWL, W3C, [WP](https://en.wikipedia.org/wiki/Web_Ontology_Language), WS
 * Resource Description Framework (RDF), W3C, [WP](https://en.wikipedia.org/wiki/Resource_Description_Framework), [WS](https://www.w3.org/RDF/)
-* RDFS, W3C, [WP](https://en.wikipedia.org/wiki/RDFS)
+* RDF Schema RDFS, W3C, [WP](https://en.wikipedia.org/wiki/RDFS)
+* Rule Interchange Format RIF, W3C, [WP](https://en.wikipedia.org/wiki/Rule_Interchange_Format)
+* Shapes Contraint Language SHACL, W3C, [WP](https://en.wikipedia.org/wiki/SHACL), [WS](https://www.w3.org/TR/shacl/), RDF shapes graphs, validation of RDF data graphs, 
 * SKOS, W3C, WP, WS
-* URI, [WP](https://en.wikipedia.org/wiki/URI)
+* URI, IETF, [WP](https://en.wikipedia.org/wiki/URI)
 
 Query languages
 * GeoSPARQL, [WP](https://en.wikipedia.org/wiki/GeoSPARQL), geo spacial linked data, ontology, geo spacial RDF data exchange, 
