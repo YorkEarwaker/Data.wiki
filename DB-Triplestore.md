@@ -18,7 +18,7 @@ Triplestore database
 * Virtuoso Universal Server, [WP](https://en.wikipedia.org/wiki/Virtuoso_Universal_Server), free and open source version OpenLink Virtuoso,
 
 Tools
-* ViziQuer, SPARQL queries on SPRAQl end points
+* ViziQuer, SPARQL queries on SPRAQL end points
 
 References
 
