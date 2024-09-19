@@ -34,6 +34,7 @@ Technology - linked data universe
 * JSON-LD, [WP](https://en.wikipedia.org/wiki/JSON-LD)
 * HTTP, IETF, [WP](https://en.wikipedia.org/wiki/HTTP)
 * International Resource Identifier IRI, IETF, [WP](https://en.wikipedia.org/wiki/Internationalized_Resource_Identifier), WS 
+* Notation 3 N3 WP, [WS](https://notation3.org/) non XML serialisation of represetation of RDF models, 
 * OWL, W3C, [WP](https://en.wikipedia.org/wiki/Web_Ontology_Language), WS
 * Resource Description Framework (RDF), W3C, [WP](https://en.wikipedia.org/wiki/Resource_Description_Framework), [WS](https://www.w3.org/RDF/)
 * RDF Schema RDFS, W3C, [WP](https://en.wikipedia.org/wiki/RDFS)
