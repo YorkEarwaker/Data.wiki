@@ -84,6 +84,8 @@ XSLT libs
 * libxml2 - C, XML parsing, GNOME
 * Saxon - Java, JavaScript, .NET, open/closed source, XSLT 3.0, ... WS
 * Xalan - Java, C++, XSLT 1.0, XPath 1.0, ASF, [WS](https://xalan.apache.org/)
+
+JSON libs <todo: consider moving>
 * Jackson [GH](https://github.com/FasterXML/jackson), [WP](https://en.wikipedia.org/wiki/Jackson_(API)), WS, Java, seralisation, JSON, Avro, BSON, CBOR, CSV, Smile, Properties, Protobuf, TOML, XML, and YAML
 * Gson [GH](https://github.com/google/gson), [WP](https://en.wikipedia.org/wiki/Gson) Java, serialization, JSON, Google
 
