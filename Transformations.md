@@ -73,8 +73,9 @@ Tools
 * Cocoon, [WP](https://en.wikipedia.org/wiki/Apache_Cocoon), ASF, 
 * XML Calabash [WS](http://xmlcalabash.com/) open source XProc processor, 
 * MorganaXProc [WS](http://www.xml-project.com/), open source XProc processor, 
-* OpenRefine, [WS](https://openrefine.org/) convert to RDF, cleansing messy data, transformations, 
-* OntoRefine, [WS](https://www.ontotext.com/products/ontotext-refine/) convert to RDF, 
+* XSLT Tester, 
+* XSLT Fiddle
+* 
 
 Libs
 
@@ -83,11 +84,14 @@ XSLT libs
 * libxml2 - C, XML parsing, GNOME
 * Saxon - Java, JavaScript, .NET, open/closed source, XSLT 3.0, ... WS
 * Xalan - Java, C++, XSLT 1.0, XPath 1.0, ASF, [WS](https://xalan.apache.org/)
+* Jackson [GH](https://github.com/FasterXML/jackson), [WP](https://en.wikipedia.org/wiki/Jackson_(API)), WS, Java, seralisation, JSON, Avro, BSON, CBOR, CSV, Smile, Properties, Protobuf, TOML, XML, and YAML
+* Gson [GH](https://github.com/google/gson), [WP](https://en.wikipedia.org/wiki/Gson) Java, serialization, JSON, Google
 
 Command line processors
 * many of the software libraries listed elsewhere.
 * xsltproc - Linux/macOS
 * xml2json - Linus/macOS
+* xsltjson - ?
 * msxsl - Windows - discontinued, posed secutiry threat
 
 Examples
