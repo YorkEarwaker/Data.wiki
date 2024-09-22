@@ -53,12 +53,13 @@ Query API
 * KML data serialization google
 
 RDF libs - some or all of; graph manipulation, serialization, querying, reasoning, strorage
-* RDFLib - Python, server side, graph interface, store in memory & persistent
-* EasyRDF - PHP, server side, 
-* ApacheJena - Java, server side
-* reflib.js - JavaScript, client side, reasoner (inference reasoing)
-* node-rdf - , , data storage
-* RDF-Ext - , , data storage
+* RDFLib WP, WS, Python, server side, graph interface, store in memory & persistent
+* RDF Commons WP, [WS](https://commons.apache.org/proper/commons-rdf/), Java, 
+* EasyRDF WP, WS, PHP, server side, 
+* ApacheJena WP, WS, Java, server side
+* reflib.js WP, WS, JavaScript, client side, reasoner (inference reasoing)
+* node-rdf WP, WS, , , data storage
+* RDF-Ext WP, WS, , , data storage
 * sparql-spin-js3 - , , parsing (Turtle, SPARQL, )
 
 References
