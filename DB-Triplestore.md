@@ -53,7 +53,7 @@ Query API
 * KML data serialization google
 
 RDF libs - some or all of; graph manipulation, serialization, querying, reasoning, strorage
-* RDFLib WP, WS, Python, server side, graph interface, store in memory & persistent
+* RDFLib [WP](https://en.wikipedia.org/wiki/RDFLib), [WS](https://rdflib.dev/), Python, server side, graph interface, store in memory & persistent
 * RDF Commons WP, [WS](https://commons.apache.org/proper/commons-rdf/), Java, 
 * EasyRDF WP, WS, PHP, server side, 
 * ApacheJena WP, WS, Java, server side
