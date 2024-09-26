@@ -75,7 +75,7 @@ Tools
 * MorganaXProc [WS](http://www.xml-project.com/), open source XProc processor, 
 * XSLT Tester, 
 * XSLT Fiddle
-* 
+* XSDEditor, free open source, 
 
 Libs
 
@@ -84,6 +84,14 @@ XSLT libs
 * libxml2 - C, XML parsing, GNOME
 * Saxon - Java, JavaScript, .NET, open/closed source, XSLT 3.0, ... WS
 * Xalan - Java, C++, XSLT 1.0, XPath 1.0, ASF, [WS](https://xalan.apache.org/)
+
+XML libs
+STaX - Java, streaming XML processing. pull based parser. large XML docs, no XSLT | XQuery engines, no XSD validation, 
+SAX - Java, XML processing, push based parser
+Xerces2 - Java, XML schema validation, XSD 1.1, 
+
+CSV libs
+Apache Commons CSV - Java, CSV file parsing and generation.
 
 JSON libs <todo: consider moving>
 * Jackson [GH](https://github.com/FasterXML/jackson), [WP](https://en.wikipedia.org/wiki/Jackson_(API)), WS, Java, seralisation, JSON, Avro, BSON, CBOR, CSV, Smile, Properties, Protobuf, TOML, XML, and YAML
@@ -109,4 +117,4 @@ File extensions
 
 References
 * Comparison of XML editors, [WP](https://en.wikipedia.org/wiki/Comparison_of_XML_editors)
-
+* XML Schema editors, [WP](https://en.wikipedia.org/wiki/XML_Schema_editors)
