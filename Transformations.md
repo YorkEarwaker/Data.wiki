@@ -8,10 +8,6 @@ ELT Extract, Load, Transform, large data volumes, ustructured data, complex tran
 
 Cleansing, data wrangling, 
 
-XProc pipelines
-<todo: table as for xslt>
-
-
 XSLT data transformations
 
 |          Input Documents              |      Transformation Application       |       Output Documents           |
@@ -20,6 +16,10 @@ XSLT data transformations
 |                                       |  >>>> XSLT Porcessor, & bespoke code  |  >>>>  Result Documents, output  |
 | XSLT Code, transformation rules  >>>> |                                       |                                  |
 
+XProc XML pipelines
+<todo: table as for xslt>
+
+Other file processing pipelines 
 
 Transformation
 * XML W3C, [WS](https://www.xml.com/) input, throughput, output
