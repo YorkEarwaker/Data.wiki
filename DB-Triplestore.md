@@ -56,7 +56,7 @@ RDF libs - some or all of; graph manipulation, serialization, querying, reasonin
 * RDFLib [WP](https://en.wikipedia.org/wiki/RDFLib), [WS](https://rdflib.dev/), Python, server side, graph interface, store in memory & persistent, support for RDF/XML, N3, NTriples, N-Quads, Turtle, TriX, JSON-LD, HexTuples, RDFa, Microdata, db's consider BerkeleyDB, SQLite, MySQL, PostgreSQL, Virtuoso, Neo4J
 * RDF Commons WP, [WS](https://commons.apache.org/proper/commons-rdf/), Java, 
 * EasyRDF WP, WS, PHP, server side, 
-* ApacheJena WP, WS, Java, server side
+* ApacheJena WP, [WS](https://jena.apache.org/getting_started/index.html), Java, server side, api, triple store, SPARQL, 
 * reflib.js WP, WS, JavaScript, client side, reasoner (inference reasoing)
 * node-rdf WP, WS, , , data storage
 * RDF-Ext WP, WS, , , data storage
