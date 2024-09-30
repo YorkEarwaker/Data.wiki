@@ -15,4 +15,6 @@ Database DB Types
 
 References
 * Comparison of relational database management systems, [WP](https://en.wikipedia.org/wiki/Comparison_of_relational_database_management_systems)
+* Embeded database, [WP](https://en.wikipedia.org/wiki/Embedded_database)
+* Mobile database, [WP](https://en.wikipedia.org/wiki/Mobile_database)
 * 
