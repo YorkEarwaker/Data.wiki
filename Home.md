@@ -14,3 +14,5 @@ Database DB Types
 * <todo: others to list >
 
 References
+* Comparison of relational database management systems, [WP](https://en.wikipedia.org/wiki/Comparison_of_relational_database_management_systems)
+* 
