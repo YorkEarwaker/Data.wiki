@@ -40,7 +40,8 @@ Technology - linked data universe
 * Shapes Contraint Language SHACL, W3C, [WP](https://en.wikipedia.org/wiki/SHACL), [WS](https://www.w3.org/TR/shacl/), RDF shapes graphs, validation of RDF data graphs, 
 * SKOS, W3C, WP, WS
 * URI, IETF, [WP](https://en.wikipedia.org/wiki/URI)
-* CURIE, w3C, [WS](https://www.w3.org/TR/curie/), Compact URI, short from URI's, 
+* CURIE, W3C, [WS](https://www.w3.org/TR/curie/), Compact URI, short from URI's, 
+* vcard, W3C, [WS](https://www.w3.org/TR/vcard-rdf/), contact details in rdf, 
 
 <todo: investigate further>
 * Commons RDF, [WS](https://www.mico-project.eu/commons-rdf/) still current?
