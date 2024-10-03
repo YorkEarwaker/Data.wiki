@@ -41,6 +41,15 @@ Technology - linked data universe
 * SKOS, W3C, WP, WS
 * URI, IETF, [WP](https://en.wikipedia.org/wiki/URI)
 
+<todo: investigate further>
+* Commons RDF, [WS](https://www.mico-project.eu/commons-rdf/) still current?
+* Apache Commons RDF
+* Apache Clerezza
+* Apache Marmotta
+* Apache Stanbol
+* SPARQL-MM
+* ...
+
 Query languages
 * GeoSPARQL, [WP](https://en.wikipedia.org/wiki/GeoSPARQL), geo spacial linked data, ontology, geo spacial RDF data exchange, 
 * SPARQL, W3C, [WP](https://en.wikipedia.org/wiki/SPARQL) WS RDF query language for triplestore, semantic querying, supports inference as first class feature, widely adopted standard
