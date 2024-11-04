@@ -28,6 +28,7 @@ Terms
 * Semantic Web
 
 Technology - linked data universe
+* Content Negotiation by Profile, W3C [WS](https://w3c.github.io/dx-connegp/connegp/)
 * JSON, [WP](https://en.wikipedia.org/wiki/Json)
 * JSON-LD, [WP](https://en.wikipedia.org/wiki/JSON-LD)
 * HTTP, IETF, [WP](https://en.wikipedia.org/wiki/HTTP)
