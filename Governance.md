@@ -1,6 +1,6 @@
 Data lifecycle management
 
-Every organisation - enterprise, business, government, ... - is an information system. Data is to information and organisation knowledge as atoms are to organs and organism pysiology. Both organisation and organism are information systems. 
+Every organisation - enterprise, business, government, ... - is an information system. Data is to information and organisation knowledge as atoms are to organs and organism physiology. Both organisation and organism are information systems. 
 
 Compliance, risk, audit, reporting, interal policy, external regulation, .
 
